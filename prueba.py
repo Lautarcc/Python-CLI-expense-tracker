@@ -2,7 +2,6 @@ gastos=[]
 categorias=[]
 opcion=0
 aviso=0
-contador=0
 while opcion != 2 :
 
     print("-------Menú de gastos-------")
